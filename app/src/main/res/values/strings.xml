@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Konversi Nilai</string>
+    <string name="title_main">Form Perhitungan Nilai Mahasiswa</string>
+    <string name="title_hasil">Hasil Kelulusan Mahasiswa</string>
+    <string name="hint_nama">Nama Mahasiswa</string>
+    <string name="hint_nim">NIM Mahasiswa</string>
+    <string name="hint_tugas">Nilai Tugas (20%)</string>
+    <string name="hint_uts">Nilai UTS (30%)</string>
+    <string name="hint_uas">Nilai UAS (50%)</string>
+    <string name="btn_hitung">HITUNG &amp; LIHAT HASIL</string>
+    <string name="btn_kembali">KEMBALI</string>
+</resources>
